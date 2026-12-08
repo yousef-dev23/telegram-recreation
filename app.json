@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Telegram-Recreation",
+    "slug": "Telegram-Recreation",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/logo.png",
+    "scheme": "telegramrecreation",
+    "userInterfaceStyle": "automatic",
+    "ios": {},
+    "android": {
+      "package": "com.coursework.telegramrecreation",
+      "adaptiveIcon": {
+        "backgroundColor": "#29A9EB",
+        "foregroundImage": "./assets/images/logo.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "server",
+      "favicon": "./assets/images/logo.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFFFFF",
+          "image": "./assets/images/logo.png",
+          "imageWidth": 200,
+          "dark": {
+            "backgroundColor": "#1F2732",
+            "image": "./assets/images/logo.png"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
